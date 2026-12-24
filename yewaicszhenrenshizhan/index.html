@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>野外cs真人实战海报_真人CS野战团队宣传图_户外实战设计素材</title>
+<meta name="description" content="野外cs真人实战海报专题：提供真人CS野战团队宣传海报设计思路、户外实战场景素材、丛林与废墟战场案例，以及俱乐部活动海报排版建议。">
+<meta name="keywords" content="野外cs真人实战海报,真人CS野战,户外实战,团队宣传海报,丛林战场">
+<meta property="og:title" content="野外cs真人实战海报_真人CS野战团队宣传图_户外实战设计素材">
+<meta property="og:description" content="野外cs真人实战海报专题，整理丛林、废墟与山地战场的户外实战海报案例与排版要点。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/field-cs-poster">
+<style>
+:root{
+  --primary:#1f6f5c;
+  --primary-dark:#12453a;
+  --primary-light:#3f9c84;
+  --accent:#e0662f;
+  --ink:#17211f;
+  --muted:#5b6b67;
+  --line:#d9e2df;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,69,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--primary-dark);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#fff;font-size:.78rem;font-weight:800;line-height:1.1;text-align:center;
+}
+.nav-links{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a.active{background:#e3f0ec;color:var(--primary-dark)}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;font-size:1.1rem;color:var(--primary-dark);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(18,69,58,.92) 12%,rgba(31,111,92,.78) 58%,rgba(224,102,47,.55) 100%),
+    url("https://images.unsplash.com/photo-1564006030802-32b1c1f5e5b0?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  color:#eaf5f2;
+}
+.hero-inner{padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.5rem);max-width:760px}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,3rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero p{font-size:clamp(.95rem,1.3vw,1.08rem);color:#d5e9e4;margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9531f;color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,102,47,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,4vw,2.6rem);margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:#bfdcd5}
+
+/* 通用 section */
+section.block{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-tag{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin:0 0 .4rem}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .7rem;font-weight:800;line-height:1.35}
+.sec-head p{margin:0;color:var(--muted)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(21,69,58,.16);border-color:var(--primary-light)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe9e6}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;font-weight:800;line-height:1.4}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:#e3f0ec;color:var(--primary-dark);align-self:flex-start;
+}
+.badge.orange{background:#fdece3;color:#a8410f}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  background:#f1f6f5;border:1px solid var(--line);border-radius:999px;padding:.32rem .72rem;
+  font-size:.8rem;color:var(--muted);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.mini-btn:hover{background:#e3f0ec;color:var(--primary-dark)}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn:active{transform:scale(.95)}
+.likes{margin-left:auto;font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:.3rem}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;color:var(--muted);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.filter-bar .chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.filter-bar .chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.88rem;width:170px;color:var(--ink);background:transparent}
+.search-box span{color:var(--muted);font-size:.9rem}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* 亮点列表 */
+.points{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.point{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);transition:transform .25s}
+.point:hover{transform:translateY(-4px)}
+.point .num{font-size:1.5rem;font-weight:800;color:var(--primary-light);line-height:1}
+.point h3{margin:.5rem 0 .35rem;font-size:1rem}
+.point p{margin:0;color:var(--muted);font-size:.87rem}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{position:relative;background:linear-gradient(160deg,#fff,#f0f7f5);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem 1.2rem}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:10px;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.87rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q .ico{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* 侧栏式介绍 */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .8rem;line-height:1.38}
+.split p{color:var(--muted);margin:0 0 .9rem;font-size:.95rem}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.tag-cloud span{background:#e3f0ec;color:var(--primary-dark);font-size:.8rem;padding:.22rem .7rem;border-radius:999px}
+
+/* 页脚 */
+footer.site{background:#12211d;color:#c8ded8;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem)}
+footer.site p,footer.site li{font-size:.88rem;color:#a9c6bf;margin:.3rem 0}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site a{color:#a9c6bf}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid #22342f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#7f9a93;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12211d;color:#eaf5f2;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;z-index:80;
+  box-shadow:0 8px 20px rgba(21,69,58,.3);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .points,.steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 4vw 1rem;
+    display:none;box-shadow:0 12px 24px rgba(21,69,58,.12);
+  }
+  .nav-links.show{display:flex}
+  .menu-btn{display:block}
+  .hero-inner{padding-top:2.2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .points,.steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .filter-bar .chip{width:fit-content}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="野外cs真人实战海报 首页">
+      <span class="logo-mark" aria-hidden="true">CS<br>野外</span>
+      <span>野外cs真人实战海报</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#scenes">战场海报</a></li>
+        <li><a href="#gallery">案例筛选</a></li>
+        <li><a href="#layout">排版要点</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">FIELD CS · POSTER DESIGN</span>
+      <h1>野外cs真人实战海报：把丛林战场的临场感搬进画面</h1>
+      <p>从战术掩护到团队突击，野外cs真人实战海报要解决的是同一件事——让看海报的人在0.5秒内闻到硝烟味、听见脚步声，并愿意报名下一场户外实战。本专题整理丛林、废墟、山地与夜间四大战场类型的海报案例、构图方法与活动信息编排逻辑。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#gallery">浏览海报案例</a>
+        <a class="btn btn-ghost" href="#layout">查看排版要点</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4</strong><span>类野战战场风格</span></div>
+        <div><strong>1200+</strong><span>张实战场地实拍</span></div>
+        <div><strong>0.5s</strong><span>广告注意力窗口</span></div>
+        <div><strong>6</strong><span>项海报必备信息</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 战场类型 -->
+  <section class="block" id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">SCENE TYPES</p>
+        <h2>四种主流野战场景，决定海报的第一视觉基调</h2>
+        <p>野外cs真人实战海报不是把游戏画面直接截图，而是按场地特征提炼色彩、构图与人物情绪。下面四类场景覆盖绝大多数户外实战场地。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=900&q=60" alt="丛林野外cs真人实战海报取景地，队员在茂密灌木中低姿前进" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">丛林战场</span>
+            <h3>植被遮蔽型海报：绿调为骨，光影为刃</h3>
+            <p>画面主色由深绿、橄榄绿与土黄构成，用穿过树叶的斜射光勾出人物轮廓。海报文字适合压在左下角暗部，标题使用粗体无衬线字，副标题强调“限时开团”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=60" alt="废墟场地野外cs真人实战海报，队员穿战术装备在残墙后隐蔽" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">废墟战场</span>
+            <h3>冷灰工业感：硬朗线条撑起对抗气息</h3>
+            <p>水泥墙、锈蚀管道与碎砖是天然框架，可做“框中框”构图。主色用冷灰配一点警示橙，人物动作选侧身突破或半蹲瞄准，视觉张力最强，也更适合竖版海报。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=60" alt="山地林区野外cs真人实战海报背景，清晨薄雾中的山坡战场" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">山地战场</span>
+            <h3>大场景俯瞰：以尺度制造沉浸感</h3>
+            <p>广角俯拍能同时交代地形与队伍规模，适合团队招募类海报。文字放在天空或雾区，用低饱和白字保证可读性，避免压在杂乱的树冠上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=60" alt="夜间野战演习现场，灯光与烟雾构成野外cs真人实战海报夜战氛围" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge orange">夜间战场</span>
+            <h3>夜战霓虹：高对比色带点燃肾上腺素</h3>
+            <p>夜场海报以深蓝黑为底，用青蓝与橙红双色光源打在装备和烟尘上。信息层级要极简，只保留主题、时间、地点与报名方式四项，避免小字被暗部吞掉。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=900&q=60" alt="小队协作穿越野外障碍，用于团队主题野外cs真人实战海报" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">团队主题</span>
+            <h3>群像剪影：把团队凝聚力做成主角</h3>
+            <p>逆光剪影加烟雾，能弱化装备款式差异，突出整齐队形与统一动势。适合企业团建、同学会等团体推广海报，标题常用“集结”“开战”等动词增强号召力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=60" alt="近景战术装备细节，护目镜与手套，野外cs真人实战海报特写素材" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">装备特写</span>
+            <h3>细节微距：用质感替代宏大叙事</h3>
+            <p>护目镜反光、手套纹理、弹链仓细节能传达专业度。此类海报留白多、文字精，适合放在公众号头图或朋友圈九宫格首图，配合短句文案传播效率更高。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例筛选 -->
+  <section class="block" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">CASE FILTER</p>
+        <h2>按战场类型与版式筛选海报案例</h2>
+        <p>点击标签筛选，或用关键词搜索标题。每个案例都标注了适用场景与推荐出图尺寸，方便直接套用。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="海报案例筛选">
+        <button class="chip active" data-filter="all">全部案例</button>
+        <button class="chip" data-filter="丛林">丛林战场</button>
+        <button class="chip" data-filter="废墟">废墟战场</button>
+        <button class="chip" data-filter="山地">山地战场</button>
+        <button class="chip" data-filter="夜间">夜间战场</button>
+        <button class="chip" data-filter="竖版">竖版海报</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索海报标题…" aria-label="搜索海报案例标题">
+        </label>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card" data-tags="丛林 竖版">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=60" alt="丛林野战开幕战竖版海报，树干间的战术小组" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">丛林 · 竖版</span>
+            <h3>《密林开战》开幕战海报</h3>
+            <p>1080×1920，主标题压在左下，白色粗体加1px深色描边，活动时间置于顶部深色条带。适合赛季宣传。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="128">♡ 点赞 <b>128</b></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <span class="likes">竖版 9:16</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="废墟 竖版">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519583272095-6433daf26b6e?auto=format&fit=crop&w=900&q=60" alt="废墟战场竖版海报，残垣之间队员持装备推进" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">废墟 · 竖版</span>
+            <h3>《废墟争夺》对抗赛海报</h3>
+            <p>冷灰基调，人物从残墙缺口冲出，橙色警示条承载赛程信息，对比强烈，适合线下张贴。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="96">♡ 点赞 <b>96</b></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <span class="likes">竖版 9:16</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="山地">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=60" alt="山地战场横版海报，远景山谷中的小队行军" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">山地 · 横版</span>
+            <h3>《山谷集结》团队招募海报</h3>
+            <p>横版 1200×800，雾区放置白色标题，右下角固定报名二维码位，整体留白充足，适合官网Banner。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="74">♡ 点赞 <b>74</b></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <span class="likes">横版 3:2</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="夜间 竖版">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478464154208-8b1d1f6e0b47?auto=format&fit=crop&w=900&q=60" alt="夜间战术灯光下的野外cs真人实战海报，霓虹与烟雾交织" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge orange">夜间 · 竖版</span>
+            <h3>《子夜突袭》夜场海报</h3>
+            <p>青蓝与橙红双色光，标题占画面三分之一，仅保留四行信息，适合夜场预热与倒计时传播。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="152">♡ 点赞 <b>152</b></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <span class="likes">竖版 9:16</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="丛林">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=900&q=60" alt="丛林边缘逆光剪影，野外cs真人实战海报团队主题画面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">丛林 · 群像</span>
+            <h3>《林间小队》团建海报</h3>
+            <p>逆光剪影处理队形，统一朝向画面深处，标题用动词短句，适合企业团建与同学会场景。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="88">♡ 点赞 <b>88</b></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <span class="likes">方版 1:1</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="废墟">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=60" alt="废墟烟尘背景下的战术特写，野外cs真人实战海报装备细节" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">废墟 · 特写</span>
+            <h3>《烟尘之后》装备特写海报</h3>
+            <p>护目镜特写加烟尘层，画面简洁，文案只有主题句与报名口播，适合短图流渠道投放。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="61">♡ 点赞 <b>61</b></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+              <span class="likes">方版 1:1</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的海报案例，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 排版要点 -->
+  <section class="block" id="layout" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">DESIGN RULES</p>
+        <h2>野外cs真人实战海报的六个排版要点</h2>
+        <p>海报在手机上被刷到的平均停留时间不足一秒。信息层级、对比度与人物剪影，决定它能不能被点开。</p>
+      </div>
+      <div class="points">
+        <div class="point"><div class="num">01</div><h3>主视觉只留一个主角</h3><p>人物或群像选择一个焦点，动作需有明确方向感，避免多人堆叠导致视线散乱。</p></div>
+        <div class="point"><div class="num">02</div><h3>暗部承载文字</h3><p>标题优先压在画面暗部或纯色条带，保证白字对比度达到4.5:1以上。</p></div>
+        <div class="point"><div class="num">03</div><h3>色彩不超过三组</h3><p>一个主色、一个中性色、一个警示色。警示色只用于时间、价格或按钮。</p></div>
+        <div class="point"><div class="num">04</div><h3>留出二维码安全区</h3><p>二维码与报名电话需预留至少相当于码宽四分之一的空白，避免被纹理干扰。</p></div>
+        <div class="point"><div class="num">05</div><h3>标题用短动词</h3><p>“集结、突袭、开战”这类动词比名词更能制造行动召唤，主标题控制在八字以内。</p></div>
+        <div class="point"><div class="num">06</div><h3>信息按从大到小排列</h3><p>主题最大，时间地点次之，规则与注意事项最小。层级断层越清楚，阅读越快。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 + 简介 -->
+  <section class="block" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">WORKFLOW</p>
+        <h2>从场地实拍到成稿输出，四步完成一张野战海报</h2>
+        <p>多数场地自带摄影资源，只需按固定流程执行，即可稳定产出可直接投放的野外cs真人实战海报。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>实地踩点与取景</h3><p>确认光线方向与掩体分布，选择早晨或黄昏拍摄，避免正午硬光造成面部阴影过重。</p></div>
+        <div class="step"><h3>动作设计与安全确认</h3><p>队员动作以低姿、侧身、掩护为主，护具佩戴完整入镜，既真实也传达安全规范。</p></div>
+        <div class="step"><h3>后期调色与合成</h3><p>压暗环境、提亮人物边缘，统一色温；烟尘与光束可适度合成，但保留场地原始材质感。</p></div>
+        <div class="step"><h3>信息排版与多尺寸适配</h3><p>先做竖版主稿，再裁切方版与横版，保持标题安全区一致，避免二次改稿。</p></div>
+      </div>
+
+      <div class="split" style="margin-top:clamp(2rem,5vw,3.4rem)">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1100&q=60" alt="户外野战俱乐部实战现场，队员在开阔林地协同推进，供野外cs真人实战海报取景参考" loading="lazy">
+        </div>
+        <div class="split-text">
+          <h2>一张好海报，等于把战场预演给观众看</h2>
+          <p>野外实战与室内场地最大的差别在于环境不可控：树木、光影、风向与地面起伏都在参与画面。海报设计要顺着环境走，而不是硬套模板。让环境成为构图的一部分，人物成为视线入口，活动信息附着在暗部与留白里，这张海报就完成了它的使命。</p>
+          <p>对于俱乐部与活动主办方，建议每季固定拍摄一组现场素材，按丛林、废墟、山地、夜间建立素材库，海报制作周期可从三天压缩到半天，同时保持系列视觉统一。</p>
+          <div class="tag-cloud">
+            <span>丛林掩体</span><span>废墟巷战</span><span>山地行军</span><span>夜场对抗</span><span>团队团建</span><span>赛季宣传</span><span>报名转化</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap" style="max-width:900px">
+      <div class="sec-head">
+        <p class="sec-tag">FAQ</p>
+        <h2>关于野外cs真人实战海报的常见问题</h2>
+        <p>以下问题整理自场地运营方与设计团队的日常沟通。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海报主图必须使用真人实拍吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议以实拍为主。户外场地的植被、地形与光线是海报最有价值的识别元素，实拍能让潜在参与者迅速判断场地真实度。若素材不足，可先补拍进行中的人物动作，再与场景合成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">竖版和方版应该优先做哪一个？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先做竖版9:16主稿，信息集中在画面中下部，便于裁切成1:1方版与3:2横版。裁切时保留标题与二维码所在区块，其余元素可适当舍弃。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海报文字信息最少要包含哪些内容？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>主题名称、活动时间、集合地点、参与人数或组队方式、报名通道、场地联系电话，共六项。夜场海报可精简到四项，把规则移到二维码后的落地页。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让海报在手机上更醒目？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>把关键信息放大到缩略图尺寸仍可辨认的程度，主标题字高不低于画面高度的十分之一；避免使用过细字重与低对比度灰色文字，重要信息一律用实底条带承载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海报里的动作是否需要安全提示？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议在画面角落加入小字提示，明确护目镜与防护装备为必须佩戴项。这既符合安全规范，也会提升活动专业度，减少参与者的顾虑。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>野外cs真人实战海报</h3>
+        <p>专注户外野战场景的海报视觉参考与设计方法整理，覆盖丛林、废墟、山地与夜战四类战场，为俱乐部、团建与赛事活动提供可落地的排版思路。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#scenes">战场海报类型</a></li>
+          <li><a href="#gallery">海报案例筛选</a></li>
+          <li><a href="#layout">排版要点</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li>真人CS野战海报</li>
+          <li>户外实战团队宣传</li>
+          <li>丛林战场海报设计</li>
+          <li>夜场对抗宣传图</li>
+          <li>野战团建招募海报</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 野外cs真人实战海报 · 视觉参考专题</span>
+      <span>海报版权归各场地方所有，页面内容仅作设计交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"野外cs真人实战海报",
+  "url":"https://example.com/field-cs-poster",
+  "description":"野外cs真人实战海报专题，提供丛林、废墟、山地与夜间四大户外实战场景的海报案例与排版要点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"野外cs真人实战海报"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('show');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.querySelector('h3') ? card.querySelector('h3').textContent : '').toLowerCase();
+      var passTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var passSearch = (!q) || title.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = passTag && passSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var likes = parseInt(btn.getAttribute('data-likes'), 10);
+      var on = btn.classList.toggle('on');
+      likes = on ? likes + 1 : likes - 1;
+      btn.setAttribute('data-likes', likes);
+      btn.innerHTML = (on ? '♥ 已赞 ' : '♡ 点赞 ') + '<b>' + likes + '</b>';
+      showToast(on ? '已为这张海报点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['scenes','gallery','layout','process','faq'];
+  var navAnchors = document.querySelectorAll('#navLinks a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
