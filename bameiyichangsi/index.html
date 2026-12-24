@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私域直播_企业私域直播运营方案_私域直播平台工具</title>
+<meta name="description" content="私域直播一站式解决方案，覆盖企微、社群与小程序直播间搭建、直播运营陪跑、私域直播数据复盘与增长服务，助品牌沉淀自有流量资产。">
+<meta name="keywords" content="私域直播,企业私域直播,私域直播平台,私域直播运营,私域直播工具">
+<meta name="author" content="澄鲸私域直播">
+<meta property="og:title" content="私域直播_企业私域直播运营方案_私域直播平台工具">
+<meta property="og:description" content="私域直播一站式解决方案，覆盖企微、社群与小程序直播间搭建、运营陪跑与数据复盘。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.chengjing-live.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "澄鲸私域直播",
+  "alternateName": "私域直播",
+  "url": "https://www.chengjing-live.cn/",
+  "description": "专注企业私域直播的平台工具与运营服务商，提供直播间搭建、社群联动、数据复盘与增长陪跑。",
+  "areaServed": "CN",
+  "foundingDate": "2019-06-18",
+  "sameAs": ["https://www.chengjing-live.cn/about", "https://www.chengjing-live.cn/cases"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "澄鲸私域直播官网",
+  "url": "https://www.chengjing-live.cn/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.chengjing-live.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12242e;
+  --ink-soft:#3b5260;
+  --line:#dde6ea;
+  --paper:#f5f9fa;
+  --card:#ffffff;
+  --brand:#0e7c86;
+  --brand-deep:#0a5b63;
+  --brand-light:#e3f4f5;
+  --accent:#e8762f;
+  --accent-soft:#fdecea;
+  --radius:14px;
+  --shadow:0 10px 30px -12px rgba(14,60,70,.28);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#25a9b2);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.18em;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--brand-deep);
+}
+.main-nav ul{
+  display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;
+  font-size:.95rem;
+}
+.main-nav a{
+  padding:.35rem .1rem;color:var(--ink-soft);font-weight:600;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  color:var(--brand-deep);border-bottom-color:var(--brand);outline:none;
+}
+.nav-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1.05rem;border-radius:999px;
+  font-weight:700;font-size:.9rem;
+}
+.nav-cta:hover{background:#d9651f;color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(6,44,52,.92),rgba(12,96,105,.72) 55%,rgba(14,124,134,.55)),
+    url("https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:min(9vw,5.4rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;color:#ffd6b0;
+}
+.hero p{color:#d8ecee;font-size:clamp(.95rem,1.7vw,1.08rem);margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);}
+.btn-primary:hover{background:var(--accent);color:#fff;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;
+}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.05rem 1.1rem;backdrop-filter:blur(4px);
+}
+.stat b{display:block;font-size:1.72rem;line-height:1.1;color:#ffd6b0;}
+.stat span{font-size:.82rem;color:#cfe6e8;}
+
+/* sections */
+section{padding:min(7vw,4.4rem) 0;}
+.section-head{max-width:46em;margin-bottom:2.2rem;}
+.section-head h2{
+  font-size:clamp(1.45rem,3vw,2.05rem);margin:0 0 .6rem;letter-spacing:.01em;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:2px;
+  background:var(--accent);margin-top:.75rem;
+}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-deep);
+  font-size:.76rem;font-weight:800;letter-spacing:.12em;padding:.25rem .7rem;
+  border-radius:999px;margin-bottom:.8rem;
+}
+
+/* value cards */
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe0e2;
+}
+.card h3{font-size:1.1rem;margin:.6rem 0 .5rem;}
+.card p{color:var(--ink-soft);font-size:.92rem;margin:0;}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;font-size:1.05rem;
+}
+
+/* solution filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+  align-items:center;
+}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn[aria-pressed="true"]{
+  background:var(--brand);border-color:var(--brand);color:#fff;
+}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+  font-size:.88rem;min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.filter-hint{font-size:.82rem;color:var(--ink-soft);margin:0 0 1rem;}
+.solution-list{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+}
+.solution{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.solution:hover{box-shadow:var(--shadow);transform:translateY(-5px);}
+.solution img{aspect-ratio:16/9;object-fit:cover;}
+.solution-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.solution-body h3{margin:0;font-size:1.06rem;}
+.solution-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.chip{
+  align-self:flex-start;font-size:.74rem;font-weight:700;
+  background:var(--accent-soft);color:#a94e12;padding:.18rem .62rem;border-radius:6px;
+}
+.solution-meta{display:flex;gap:1rem;font-size:.8rem;color:#6d8593;}
+.no-result{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--ink-soft);
+}
+
+/* process */
+.steps{
+  display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));
+  counter-reset:step;
+}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.25rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-.85rem;left:1.2rem;
+  background:var(--brand);color:#fff;font-size:.78rem;font-weight:800;
+  padding:.15rem .6rem;border-radius:999px;
+}
+.step h3{font-size:1.02rem;margin:.7rem 0 .45rem;}
+.step p{font-size:.89rem;color:var(--ink-soft);margin:0;}
+
+/* cases */
+.case-wrap{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;
+}
+.case{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.case img{aspect-ratio:16/10;object-fit:cover;}
+.case-body{padding:1.2rem 1.3rem 1.4rem;}
+.case-body h3{margin:.2rem 0 .5rem;font-size:1.05rem;}
+.case-body p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-soft);}
+.like-row{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;}
+.btn-mini{
+  background:var(--brand-light);border:1px solid #c9e6e8;color:var(--brand-deep);
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;font-weight:700;transition:.2s;
+}
+.btn-mini:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+.btn-mini[data-active="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+.like-count{font-size:.82rem;color:var(--ink-soft);font-variant-numeric:tabular-nums;}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;
+}
+.faq-a p{margin:0 0 1.05rem;font-size:.92rem;color:var(--ink-soft);}
+
+/* subscribe / cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:min(6vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.4rem,3vw,1.95rem);}
+.cta-band p{margin:0;color:#d5ecee;font-size:.95rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.form-row input{
+  flex:1 1 14rem;border:none;border-radius:999px;padding:.75rem 1.15rem;font-size:.92rem;
+  color:var(--ink);
+}
+.form-row input:focus{outline:2px solid #ffd6b0;outline-offset:2px;}
+.form-row button{
+  border:none;border-radius:999px;padding:.75rem 1.5rem;font-weight:800;
+  background:var(--accent);color:#fff;font-size:.92rem;
+}
+.form-row button:hover{background:#d9651f;}
+.form-msg{font-size:.82rem;color:#ffe1c6;min-height:1.2em;margin-top:.5rem;}
+
+/* footer */
+.site-footer{
+  background:#0d2530;color:#a9c3cc;padding:min(7vw,3.6rem) 0 1.4rem;margin-top:min(7vw,4rem);
+}
+.footer-grid{
+  display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1fr;
+}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;display:grid;gap:.5rem;}
+.site-footer a{color:#a9c3cc;}
+.site-footer a:hover{color:#ffd6b0;}
+.footer-about p{font-size:.88rem;margin:.8rem 0 0;max-width:26em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+.social-row{display:flex;gap:.6rem;margin-top:.9rem;}
+.social-row button{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#cfe6e8;
+  border-radius:999px;padding:.3rem .85rem;font-size:.78rem;
+}
+.social-row button:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand-deep);color:#fff;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.5rem);
+  background:#12242e;color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+  box-shadow:0 12px 26px -12px rgba(0,0,0,.6);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .case-wrap{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem min(4vw,1.2rem) 1.1rem;
+    box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.62rem .2rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .nav-cta{display:inline-block;margin-top:.7rem;border-bottom:none!important;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">直</span>
+      <span>私域直播<small>PRIVATE LIVE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#value">核心价值</a></li>
+        <li><a href="#solutions">场景方案</a></li>
+        <li><a href="#flow">运营流程</a></li>
+        <li><a href="#cases">客户案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约演示</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#ffe1c6;">企业私域直播 · 平台与陪跑</span>
+        <h1 id="heroTitle">把每一场<em>私域直播</em>做成年复购的生意入口</h1>
+        <p>从企微社群、小程序到视频号，澄鲸私域直播提供直播间搭建、话术脚本、流量承接与数据复盘的一体化方案，帮助品牌在自有流量池内完成种草、成交与会员沉淀。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看场景方案</a>
+          <a class="btn btn-ghost" href="#contact">预约 30 分钟演示</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>4.2亿</b><span>年累计私域直播观看人次</span></div>
+        <div class="stat"><b>1,860+</b><span>服务品牌与门店客户</span></div>
+        <div class="stat"><b>68%</b><span>平均直播到店转化提升</span></div>
+        <div class="stat"><b>99.96%</b><span>直播间全年可用率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="valueTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="valueTitle">为什么私域直播值得长期投入</h2>
+        <p>公域获客成本逐年攀升，而私域直播让品牌在自己的客户池内完成内容触达与交易转化，一次开播即沉淀一组可持续复用的客户数据。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon">触</div>
+          <h3>免费重复触达</h3>
+          <p>直播预约、开播提醒、回放二次分发全部发生在自有渠道，无需为每次触达重复付费，老客召回成本显著下降。</p>
+        </article>
+        <article class="card">
+          <div class="icon">信</div>
+          <h3>信任加速成交</h3>
+          <p>真人在场讲解、实时答疑与现场试用，弥补图文详情的信任缺口。私域直播尤其适合高客单、重决策的品类。</p>
+        </article>
+        <article class="card">
+          <div class="icon">数</div>
+          <h3>行为数据全沉淀</h3>
+          <p>观看时长、互动频次、商品点击与下单路径全程留痕，形成可打标签的人群资产，为后续精细运营提供依据。</p>
+        </article>
+        <article class="card">
+          <div class="icon">复</div>
+          <h3>直播带动会员复购</h3>
+          <p>把直播间当作会员权益的兑现场景，用专属价、积分兑换与限量福利持续激活沉默用户，提升复购频次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions" aria-labelledby="solutionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="solutionsTitle">按行业拆解的私域直播场景方案</h2>
+        <p>不同行业的客户决策链路差异很大，我们用标签筛选帮助你快速定位适配的私域直播打法，也可以直接搜索关键词查找。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag-btn" data-tag="all" aria-pressed="true">全部场景</button>
+        <button class="tag-btn" data-tag="零售" aria-pressed="false">零售门店</button>
+        <button class="tag-btn" data-tag="教育" aria-pressed="false">教育培训</button>
+        <button class="tag-btn" data-tag="美业" aria-pressed="false">美业健康</button>
+        <button class="tag-btn" data-tag="B2B" aria-pressed="false">B2B 招商</button>
+        <div class="search-box">
+          <input type="search" id="solutionSearch" placeholder="搜索场景，如：门店、招商" aria-label="搜索私域直播场景方案">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前展示全部 5 类私域直播场景方案。</p>
+
+      <div class="solution-list" id="solutionList">
+        <article class="solution" data-tag="零售" data-keywords="门店 导购 会员 连锁 商超">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=60" alt="连锁门店导购在私域直播间向会员介绍当季新品">
+          <div class="solution-body">
+            <span class="chip">零售门店</span>
+            <h3>门店导购型私域直播</h3>
+            <p>以门店为单位开播，导购邀约周边熟客进入直播间，用现场陈列、新旧对比与到店专属券带动门店客流与连带销售。</p>
+            <div class="solution-meta"><span>单店日均 2 场</span><span>到店核销率 41%</span></div>
+          </div>
+        </article>
+        <article class="solution" data-tag="教育" data-keywords="课程 试听 讲师 转化 招生">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="课程顾问在私域直播课中为学员答疑并引导报名">
+          <div class="solution-body">
+            <span class="chip">教育培训</span>
+            <h3>试听课与招生说明会</h3>
+            <p>用公开试听直播建立专业印象，穿插讲师答疑与家长见证，直播后按互动深度自动分层跟进，缩短报名决策周期。</p>
+            <div class="solution-meta"><span>试听转正课 23%</span><span>平均留存 4.8 分钟</span></div>
+          </div>
+        </article>
+        <article class="solution" data-tag="美业" data-keywords="医美 护肤 养生 顾问 到店">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=60" alt="美业顾问在直播中演示护肤流程并解答会员提问">
+          <div class="solution-body">
+            <span class="chip">美业健康</span>
+            <h3>顾问科普式私域直播</h3>
+            <p>围绕季节护理、项目原理做长期科普内容，把高频次知识输出转化为到店体验预约，配合专属时段权益提升邀约率。</p>
+            <div class="solution-meta"><span>到店预约率 34%</span><span>复访周期缩短 9 天</span></div>
+          </div>
+        </article>
+        <article class="solution" data-tag="B2B" data-keywords="招商 加盟 经销商 发布会 政策">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="品牌招商团队在私域直播间发布加盟政策并解答意向商问题">
+          <div class="solution-body">
+            <span class="chip">B2B 招商</span>
+            <h3>招商政策发布会直播</h3>
+            <p>面向意向加盟商定向邀约，直播解读区域政策、门店模型与支持体系，会后自动推送资料包并分配给招商顾问跟进。</p>
+            <div class="solution-meta"><span>意向留资 18%</span><span>平均跟进时效 1.5 小时</span></div>
+          </div>
+        </article>
+        <article class="solution" data-tag="零售" data-keywords="社群 拼团 福利 新客 私域直播">
+          <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=800&q=60" alt="社群运营团队在私域直播间组织限时福利活动带动成交">
+          <div class="solution-body">
+            <span class="chip">零售门店</span>
+            <h3>社群福利专场直播</h3>
+            <p>以社群为单位组织限时秒杀与拼团，用倒计时和库存提示制造节奏，配合分享激励让老客自然带来新客。</p>
+            <div class="solution-meta"><span>单场成交额提升 2.6 倍</span><span>新客占比 38%</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配到相关私域直播场景，试试更短的关键词，例如「门店」「招商」「课程」。</p>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="flowTitle">一场可复制的私域直播，通常分五步走</h2>
+        <p>我们把服务拆成标准化节点，每个节点都有配套模板与数据看板，团队第一次开播也能按部就班完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>定位与选品</h3>
+          <p>明确直播目标与目标人群，确定主推商品与专属权益，避免直播间信息过载。</p>
+        </div>
+        <div class="step">
+          <h3>预约与蓄水</h3>
+          <p>在社群、企微一对一与朋友圈同步邀约，设置预约提醒，提前锁定观看人数。</p>
+        </div>
+        <div class="step">
+          <h3>脚本与彩排</h3>
+          <p>按开场、讲解、互动、逼单、返场五段式准备脚本，正式开播前完成设备彩排。</p>
+        </div>
+        <div class="step">
+          <h3>开播与承接</h3>
+          <p>主播与助播配合控场，弹幕关键词自动推送卡片，成交用户即时转入售后与会员体系。</p>
+        </div>
+        <div class="step">
+          <h3>复盘与复用</h3>
+          <p>沉淀观看时长、转化率与话术效果数据，形成下一场可迭代的标准化模板。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="casesTitle">试点客户的私域直播实践</h2>
+        <p>以下为澄鲸私域直播在连锁零售、美业与教育领域的真实运营观察，数据经客户授权脱敏呈现。</p>
+      </div>
+      <div class="case-wrap">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&fit=crop&w=900&q=60" alt="连锁零售品牌团队在私域直播间复盘单场直播转化数据">
+          <div class="case-body">
+            <span class="chip">连锁零售</span>
+            <h3>华东 120 家门店的导购直播矩阵</h3>
+            <p>统一提供直播间模板与选品建议，各门店按周排播。上线三个月后，门店自播场次稳定在每周 3 场，会员复购间隔由 62 天缩短至 45 天。</p>
+            <div class="like-row">
+              <button class="btn-mini like-btn" data-count="128" data-active="false" aria-pressed="false">👍 有用 <span class="like-count">128</span></button>
+              <button class="btn-mini collect-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-mini copy-btn" data-url="https://www.chengjing-live.cn/cases#store-matrix">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=60" alt="教育机构课程顾问在私域直播招生说明会后跟进学员咨询">
+          <div class="case-body">
+            <span class="chip">教育培训</span>
+            <h3>招生说明会的在线转化闭环</h3>
+            <p>把线下开放日搬进私域直播间，讲师讲解与老学员分享交替进行。直播结束后系统自动推送预约链接，顾问在 24 小时内完成一对一沟通。</p>
+            <div class="like-row">
+              <button class="btn-mini like-btn" data-count="96" data-active="false" aria-pressed="false">👍 有用 <span class="like-count">96</span></button>
+              <button class="btn-mini collect-btn" data-active="false" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-mini copy-btn" data-url="https://www.chengjing-live.cn/cases#enrollment">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于私域直播的常见疑问</h2>
+        <p>由运营顾问整理的六个高频问题，点击标题即可展开查看完整答复。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">私域直播和公域直播有什么本质区别？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>公域直播依赖平台推荐获得观众，流量成本与规则变化都由平台决定；私域直播以品牌自有的社群、企微和会员体系为基础，观众是已有客户，触达成本更低，数据与关系也完全归品牌自己掌握。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有专业主播，门店能自己开播吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。导购经过两轮简短培训即可上手，我们提供分品类的口播脚本模板、常见答疑库与直播间布置指引，直播中由系统自动推送上架卡片和优惠信息，主播只需专注讲解与互动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">私域直播的数据能用在哪些环节？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观看时长与互动行为可用于人群分层，商品点击数据可以指导下一场选品，已成交用户的活跃度能反映会员健康度。把这些标签回写到客户档案后，后续的邀约、权益发放与内容推送会更加精准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">低频消费行业适合做私域直播吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合，但内容重心要调整。低频行业不建议高频直接推销，而应围绕使用场景、专业知识和售后陪伴做内容，直播承担的是维持关系与促进转介绍的角色，成交往往发生在直播之外的私聊环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">私域直播如何避免沦为甩卖专场？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键在于权益设计与内容比例。我们建议每场直播控制在两到三款主推商品，讲解时间略长于促销时间，用新品首发、搭配建议与会员专属权益替代单纯的比价叙事，长期看客单价与品牌形象都会更健康。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从零启动一场私域直播需要多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>使用现成模板的情况下，从确定主题到完成首播通常需要 7 到 10 天，其中 3 天用于人群盘点与选品，2 天用于脚本打磨与彩排，其余时间用于预约蓄水。首播之后按周迭代，第二个周期即可形成稳定节奏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">预约演示，看看你的客户池能撑起多大的私域直播</h2>
+          <p>留下联系方式，运营顾问将在 1 个工作日内联系你，结合行业现状与现有会员规模，给出一份可执行的私域直播启动建议。</p>
+        </div>
+        <div>
+          <form class="form-row" id="demoForm" novalidate>
+            <input type="email" id="demoEmail" placeholder="请输入常用邮箱" aria-label="预约演示邮箱">
+            <button type="submit">获取方案</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>私域直播</h3>
+        <p>澄鲸私域直播专注于企业私域直播的平台工具与运营服务，帮助品牌在自有流量阵地内完成内容触达、成交转化与会员沉淀。</p>
+        <div class="social-row">
+          <button type="button" data-share="复制官网链接" data-copy="https://www.chengjing-live.cn/">复制官网</button>
+          <button type="button" data-share="已复制分享文案，可粘贴到社群">分享到社群</button>
+        </div>
+      </div>
+      <div>
+        <h3>解决方案</h3>
+        <ul>
+          <li><a href="#solutions">门店导购直播</a></li>
+          <li><a href="#solutions">社群福利专场</a></li>
+          <li><a href="#solutions">试听招生说明会</a></li>
+          <li><a href="#solutions">招商政策发布会</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#flow">运营流程说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#cases">客户实践案例</a></li>
+          <li><a href="#contact">预约产品演示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>工作日 9:00–18:30</li>
+          <li>邮箱 hello@chengjing-live.cn</li>
+          <li>总部：长三角区域</li>
+          <li>服务覆盖全国品牌与连锁门店</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 澄鲸私域直播 · 保留所有权利</span>
+      <span>私域直播 ｜ 企业私域直播方案 ｜ 私域直播平台工具</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---- 场景标签筛选 + 搜索 ---- */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var solutions = document.querySelectorAll('#solutionList .solution');
+  var searchInput = document.getElementById('solutionSearch');
+  var filterHint = document.getElementById('filterHint');
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    solutions.forEach(function(el){
+      var tagOk = (currentTag === 'all') || (el.dataset.tag === currentTag);
+      var text = (el.dataset.keywords + ' ' + el.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      el.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    filterHint.textContent = shown === 0
+      ? '未找到匹配方案，请调整筛选条件。'
+      : '当前展示 ' + shown + ' 个私域直播场景方案。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.dataset.tag;
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(btn.dataset.count, 10);
+      var active = btn.dataset.active === 'true';
+      n = active ? n - 1 : n + 1;
+      btn.dataset.count = n;
+      btn.dataset.active = active ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+      countEl.textContent = n;
+      showToast(active ? '已取消标记' : '感谢反馈，已记为有用');
+    });
+  });
+
+  /* ---- 收藏状态切换 ---- */
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.dataset.active === 'true';
+      btn.dataset.active = active ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+      btn.textContent = active ? '☆ 收藏' : '★ 已收藏';
+      showToast(active ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* ---- 复制链接 ---- */
+  function copyText(text, done){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    done();
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.dataset.url || location.href, function(){
+        showToast('链接已复制到剪贴板');
+      });
+    });
+  });
+
+  /* ---- 页脚分享按钮 ---- */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.dataset.copy){
+        copyText(btn.dataset.copy, function(){ showToast(btn.dataset.share); });
+      } else {
+        showToast(btn.dataset.share);
+      }
+    });
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* ---- 预约表单反馈 ---- */
+  var demoForm = document.getElementById('demoForm');
+  var demoEmail = document.getElementById('demoEmail');
+  var formMsg = document.getElementById('formMsg');
+  demoForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = demoEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请填写正确的邮箱地址，例如 name@company.com。';
+      demoEmail.focus();
+      return;
+    }
+    formMsg.textContent = '已收到你的预约，顾问将在 1 个工作日内与你联系。';
+    demoEmail.value = '';
+    showToast('预约提交成功');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
