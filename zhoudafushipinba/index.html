@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>周大福视频_周大福品牌短片_黄金珠宝影像</title>
+<meta name="description" content="周大福视频专区，汇集周大福品牌短片、黄金婚嫁影像、珠宝工艺记录与门店体验视频，解读周大福美钻与金饰之美。">
+<meta name="keywords" content="周大福视频,周大福品牌短片,周大福黄金视频,周大福珠宝影像">
+<meta name="theme-color" content="#8A1C2B">
+<meta property="og:title" content="周大福视频_周大福品牌短片_黄金珠宝影像">
+<meta property="og:description" content="周大福视频专区，汇集品牌短片、工艺记录与门店体验影像。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#8A1C2B;
+    --brand-dark:#5E111C;
+    --brand-soft:#C9A227;
+    --ink:#1B1B20;
+    --ink-2:#4A4A55;
+    --line:#E3E0DB;
+    --bg:#F7F5F2;
+    --card:#FFFFFF;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(27,27,32,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+    line-height:1.75;font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,1.1rem + 2.2vw,2.6rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.3rem,1.05rem + 1.1vw,1.95rem)}
+  h3{font-size:clamp(1.05rem,.98rem + .4vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.55rem 0}
+  .logo{
+    font-weight:800;font-size:1.25rem;letter-spacing:.14em;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand-soft);display:inline-block}
+  nav.primary{margin-left:auto}
+  nav.primary ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+  nav.primary a{
+    display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);
+    font-size:.95rem;transition:background .2s,color .2s;
+  }
+  nav.primary a:hover,nav.primary a:focus-visible{background:#F1E6E4;color:var(--brand-dark);outline:none}
+  nav.primary a:focus-visible{box-shadow:0 0 0 2px var(--brand-soft)}
+  .burger{
+    margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+    border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+  }
+  .burger:focus-visible{outline:3px solid var(--brand-soft)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,#3A0A12 0%,var(--brand) 55%,#7A1622 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 78% 30%,rgba(201,162,39,.35),transparent 55%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:clamp(2.2rem,5vw,4.2rem) 0}
+  .hero h1{color:#fff;margin-bottom:.5em}
+  .hero .kicker{display:inline-block;font-size:.82rem;letter-spacing:.22em;color:#F0D9A8;border:1px solid rgba(240,217,168,.55);border-radius:999px;padding:.2rem .8rem;margin-bottom:1rem}
+  .hero p{color:#F3E6E6;max-width:34rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.68rem 1.35rem;
+    font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s;
+    font-size:.95rem;
+  }
+  .btn:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+  .btn-primary{background:var(--brand-soft);color:#3A0A12}
+  .btn-primary:hover{background:#D9B238;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+  .hero-media{border-radius:20px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22)}
+  .hero-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:var(--radius);overflow:hidden;margin:-1.6rem 0 0;position:relative;z-index:5;box-shadow:var(--shadow)}
+  .stat{background:var(--card);padding:1.1rem 1rem;text-align:center}
+  .stat b{display:block;font-size:clamp(1.15rem,.9rem + .9vw,1.6rem);color:var(--brand)}
+  .stat span{font-size:.82rem;color:var(--ink-2)}
+
+  /* sections */
+  section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+  .sec-head{max-width:46rem;margin-bottom:1.8rem}
+  .sec-head .eyebrow{font-size:.8rem;letter-spacing:.2em;color:var(--brand);font-weight:700;text-transform:uppercase}
+  .sec-head p{color:var(--ink-2)}
+  .alt{background:#FBFAF8;border-block:1px solid var(--line)}
+
+  /* filters */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:3px solid var(--brand-soft)}
+  .searchbox{margin-left:auto;display:flex;gap:.4rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .95rem}
+  .searchbox input{border:0;outline:none;font-size:.92rem;padding:.35rem 0;width:11rem;background:transparent;color:var(--ink)}
+  .searchbox button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.42rem .95rem;cursor:pointer;font-size:.88rem}
+  .searchbox button:hover{background:var(--brand-dark)}
+
+  /* video grid */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.35rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#E0C9C9}
+  .card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#EDE9E4}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .badge{
+    position:absolute;left:.75rem;top:.75rem;background:rgba(27,27,32,.72);color:#fff;
+    font-size:.72rem;letter-spacing:.06em;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+  }
+  .dur{position:absolute;right:.75rem;bottom:.75rem;background:rgba(27,27,32,.78);color:#fff;font-size:.72rem;padding:.18rem .5rem;border-radius:6px}
+  .card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{margin:0;font-size:1.02rem}
+  .card-body .meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap}
+  .card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+  .card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .78rem;
+    font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;transition:.2s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand)}
+  .act:focus-visible{outline:3px solid var(--brand-soft)}
+  .act.liked{background:#FBEDEE;border-color:#E0A9B0;color:var(--brand)}
+  .act.saved{background:#FFF7E3;border-color:#E4CE8F;color:#8A6A12}
+  .empty-state{display:none;padding:2.5rem 1rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+  .empty-state.show{display:block}
+
+  /* story / featured */
+  .feature{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+  .feature .media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+  .feature .media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .feature ul{padding-left:1.1rem;color:var(--ink-2)}
+  .feature li{margin-bottom:.45rem}
+  .quote{
+    margin-top:1.4rem;padding:1rem 1.15rem;border-left:3px solid var(--brand-soft);
+    background:#FFF9EC;border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.94rem;
+  }
+
+  /* process */
+  .process{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem}
+  .step .num{
+    width:2.1rem;height:2.1rem;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-weight:700;font-size:.92rem;margin-bottom:.75rem;
+  }
+  .step h3{font-size:1rem;margin-bottom:.35em}
+  .step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+  /* faq */
+  .faq{display:grid;gap:.75rem}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.05rem;transition:border-color .2s}
+  details[open]{border-color:#E0C9C9}
+  summary{cursor:pointer;padding:.85rem 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .25s}
+  details[open] summary::after{content:"－"}
+  summary:focus-visible{outline:3px solid var(--brand-soft);border-radius:6px}
+  details p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+
+  /* cta */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+    color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#F1DFDF;margin:0}
+  .cta form{display:flex;gap:.5rem;flex-wrap:wrap}
+  .cta input{
+    flex:1 1 12rem;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);
+    color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;outline:none;
+  }
+  .cta input::placeholder{color:#E9C9C9}
+  .cta input:focus{border-color:var(--brand-soft);box-shadow:0 0 0 3px rgba(201,162,39,.35)}
+  .form-msg{font-size:.85rem;color:#F6E2A8;min-height:1.2em;flex-basis:100%}
+
+  /* footer */
+  footer.site{background:#16161A;color:#C9C9D2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer.site a{color:#C9C9D2;font-size:.88rem}
+  footer.site a:hover{color:#EBCB7A}
+  footer.site a:focus-visible{outline:2px solid var(--brand-soft);border-radius:4px}
+  .foot-note{border-top:1px solid #2A2A31;margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;color:#8C8C99;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  /* toast + back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,150%);
+    background:#1B1B20;color:#fff;padding:.65rem 1.25rem;border-radius:999px;
+    font-size:.88rem;z-index:90;transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 8px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;box-shadow:var(--shadow);
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px)}
+  #toTop:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+    .feature{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    nav.primary{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.5rem 1rem 1rem;
+    }
+    nav.primary.open{display:block}
+    nav.primary ul{flex-direction:column;gap:.15rem}
+    nav.primary a{padding:.62rem .5rem;border-radius:8px}
+    .searchbox{margin-left:0;flex:1 1 100%;width:100%}
+    .searchbox input{width:100%}
+    .grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr;margin-top:-1rem}
+    h1{letter-spacing:0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>周大福视频</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#videos">影像精选</a></li>
+        <li><a href="#brand-film">品牌短片</a></li>
+        <li><a href="#craft">工艺记录</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">影像订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">BRAND FILM ARCHIVE</span>
+        <h1>周大福视频：把珠宝的光芒留在画面里</h1>
+        <p>从婚嫁金饰的温柔叙事，到钻石切割的微距特写，再到门店真实服务瞬间，周大福视频用影像记录珠宝与人之间最真诚的连接。这里汇集品牌短片、工艺纪录与用户故事，让每一帧都有温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览全部影像</a>
+          <a class="btn btn-ghost" href="#brand-film">观看品牌主片</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=70" alt="周大福视频封面：金色项链与红丝绒背景的珠宝特写" loading="eager" width="1200" height="750">
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>36 支</b><span>年度品牌影像</span></div>
+      <div class="stat" role="listitem"><b>12 类</b><span>工艺与场景主题</span></div>
+      <div class="stat" role="listitem"><b>4K</b><span>超清记录标准</span></div>
+      <div class="stat" role="listitem"><b>98%</b><span>观众完成播放</span></div>
+    </div>
+  </div>
+
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Video Library</span>
+        <h2>影像精选：按主题挑选你想看的内容</h2>
+        <p>周大福视频内容按婚嫁、工艺、门店与设计师四个方向编排。使用下方标签筛选或直接搜索片名，快速找到与你此刻心情相符的那一支。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="影像筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="wedding" aria-pressed="false">婚嫁影像</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">工艺纪录</button>
+        <button class="chip" data-filter="store" aria-pressed="false">门店体验</button>
+        <button class="chip" data-filter="design" aria-pressed="false">设计师访谈</button>
+        <div class="searchbox">
+          <label class="sr-only" for="q">搜索周大福视频</label>
+          <input id="q" type="search" placeholder="搜索片名或主题" autocomplete="off">
+          <button id="qBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="videoGrid">
+        <article class="card" data-cat="wedding" data-keywords="婚嫁 黄金 龙凤 喜字 婚礼">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=70" alt="周大福视频：婚嫁黄金龙凤手镯特写画面" loading="lazy" width="800" height="500">
+            <span class="badge">婚嫁影像</span>
+            <span class="dur">03:42</span>
+          </div>
+          <div class="card-body">
+            <h3>一镯承喜：婚嫁金饰的当代叙事</h3>
+            <div class="meta"><span>发布 2026-11</span><span>摄制 香港</span></div>
+            <p>以一对新娘手镯为线索，记录婚嫁黄金从选料到佩戴的完整旅程，讲述家族祝福如何被握在掌心。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="312">♡ 喜欢 312</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="工艺 花丝 雕刻 手工 金匠">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=70" alt="周大福视频：金匠手工花丝工艺微距拍摄" loading="lazy" width="800" height="500">
+            <span class="badge">工艺纪录</span>
+            <span class="dur">05:18</span>
+          </div>
+          <div class="card-body">
+            <h3>花丝之间：六十分钟的耐心</h3>
+            <div class="meta"><span>发布 2026-10</span><span>摄制 深圳</span></div>
+            <p>镜头贴近金匠指尖，呈现花丝、錾刻与抛光三道关键工序，解释一件金饰为何需要数十小时打磨。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="268">♡ 喜欢 268</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="store" data-keywords="门店 体验 试戴 服务 顾问">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1531995811006-35cb42e1a022?auto=format&fit=crop&w=800&q=70" alt="周大福视频：门店珠宝顾问为顾客试戴手链" loading="lazy" width="800" height="500">
+            <span class="badge">门店体验</span>
+            <span class="dur">02:56</span>
+          </div>
+          <div class="card-body">
+            <h3>柜台之外：一次不赶时间的试戴</h3>
+            <div class="meta"><span>发布 2026-09</span><span>摄制 成都</span></div>
+            <p>跟随一位珠宝顾问的日常，看她如何读懂顾客的场合需求，并完成一次从容的试戴与讲解。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="197">♡ 喜欢 197</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design" data-keywords="设计 钻石 切割 灵感 访谈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=70" alt="周大福视频：设计师展示钻石项链设计手稿" loading="lazy" width="800" height="500">
+            <span class="badge">设计师访谈</span>
+            <span class="dur">04:31</span>
+          </div>
+          <div class="card-body">
+            <h3>切面灵感：一枚美钻的诞生</h3>
+            <div class="meta"><span>发布 2026-08</span><span>摄制 广州</span></div>
+            <p>珠宝设计师讲述如何在切割面数、火彩与佩戴舒适度之间取舍，让钻石在自然光下也足够动人。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="341">♡ 喜欢 341</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wedding" data-keywords="婚嫁 古法金 中式 婚礼 拍摄">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=70" alt="周大福视频：中式婚礼场景中的古法金饰佩戴" loading="lazy" width="800" height="500">
+            <span class="badge">婚嫁影像</span>
+            <span class="dur">03:05</span>
+          </div>
+          <div class="card-body">
+            <h3>古法金的中式浪漫</h3>
+            <div class="meta"><span>发布 2026-07</span><span>摄制 杭州</span></div>
+            <p>在中式婚服与院落光影之间，古法金饰以哑光质感出现，呈现含蓄、端庄的东方审美。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="225">♡ 喜欢 225</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="镶嵌 微距 焊接 匠人 质检">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=800&q=70" alt="周大福视频：技师进行宝石镶嵌的微距画面" loading="lazy" width="800" height="500">
+            <span class="badge">工艺纪录</span>
+            <span class="dur">06:02</span>
+          </div>
+          <div class="card-body">
+            <h3>零点一毫米的准度</h3>
+            <div class="meta"><span>发布 2026-06</span><span>摄制 苏州</span></div>
+            <p>从爪镶到密镶，镜头记录技师在放大镜下的每一次压镶，以及质检环节的逐件复检。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="288">♡ 喜欢 288</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="store" data-keywords="门店 清洗 保养 售后 讲解">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1620656798579-1984d9e87df7?auto=format&fit=crop&w=800&q=70" alt="周大福视频：门店保养服务为顾客清洗金饰" loading="lazy" width="800" height="500">
+            <span class="badge">门店体验</span>
+            <span class="dur">02:12</span>
+          </div>
+          <div class="card-body">
+            <h3>保养课：让金饰重新变亮</h3>
+            <div class="meta"><span>发布 2026-05</span><span>摄制 北京</span></div>
+            <p>一支短小的实用影像，讲解日常佩戴、收纳与清洗要点，帮助顾客延长珠宝的光泽寿命。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="176">♡ 喜欢 176</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design" data-keywords="设计 系列 灵感 展览 珠宝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=70" alt="周大福视频：设计师访谈现场的珠宝系列陈列" loading="lazy" width="800" height="500">
+            <span class="badge">设计师访谈</span>
+            <span class="dur">04:47</span>
+          </div>
+          <div class="card-body">
+            <h3>一座城的颜色，一个系列</h3>
+            <div class="meta"><span>发布 2026-04</span><span>摄制 上海</span></div>
+            <p>设计师从城市清晨的光线获得灵感，用渐变金与镶嵌工艺完成一整季新品的色彩推演。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="254">♡ 喜欢 254</button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState">没有找到匹配的周大福视频，试试更换关键词，例如“婚嫁”“工艺”“门店”或“设计”。</p>
+    </div>
+  </section>
+
+  <section id="brand-film" class="alt">
+    <div class="wrap feature">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1541516220233-e2f7e5a8d4a4?auto=format&fit=crop&w=1200&q=70" alt="周大福品牌短片画面：光线下的黄金饰品陈列" loading="lazy" width="1200" height="900">
+      </div>
+      <div>
+        <span class="eyebrow" style="color:var(--brand);font-size:.8rem;letter-spacing:.2em;font-weight:700">BRAND FILM</span>
+        <h2>品牌短片：为什么我们要拍珠宝</h2>
+        <p>珠宝的体积很小，但它承载的时间很长。一支三十秒的周大福视频，可能要花六周准备：确认光线角度、等待手工工序、说服佩戴者用真实的动作完成镜头。我们相信，只有当画面里的情绪是真实的，观众才会记住珠宝背后的那个人。</p>
+        <ul>
+          <li>以人物先行的叙事方式，让珠宝自然出现在生活里；</li>
+          <li>坚持自然光与近距离微距结合，保留金属最细微的反光；</li>
+          <li>所有工艺镜头均由在职技师完成，不使用替代品摆拍；</li>
+          <li>每支影像同步提供文字版解读，便于快速浏览要点。</li>
+        </ul>
+        <div class="quote">“我们拍的从来不是一枚戒指，而是它被戴上那一天，所有人都笑了的样子。”——周大福影像内容团队</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Behind the Lens</span>
+        <h2>影像背后的四道工序</h2>
+        <p>一支周大福视频从构思到上线，需要经过四个阶段的打磨。了解这些流程，也就能明白画面里那些细节为何值得反复观看。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>选题与踩点</h3>
+          <p>确定影像主题与情绪基调，实地查看门店或工坊光线条件，规划机位与拍摄时段。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>物件与人物准备</h3>
+          <p>挑选与主题匹配的珠宝作品，邀请真实佩戴者与在职技师参与，保留自然反应。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>拍摄与微距记录</h3>
+          <p>同步使用广角与微距镜头，兼顾环境叙事与材质细节，重要工序不铺设额外灯光。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>剪辑与上线</h3>
+          <p>完成调色与声音设计，输出横竖两个版本，附上要点解读，同步发布到影像库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Voices</span>
+        <h2>观众怎么说</h2>
+        <p>影像上线后，我们收到大量来自门店与线上的反馈。以下文字来自真实观众的留言整理，也构成了我们继续拍摄周大福视频的理由。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>“看得见手上的温度”</h3>
+            <p>看完花丝工艺那一支，才明白金饰为什么便宜不得。手指被工具磨出的痕迹，比任何广告语都有说服力。</p>
+            <div class="meta">—— 影像观众 · 杭州</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>“婚礼前的一次预习”</h3>
+            <p>婚嫁影像帮我理清了该选什么款、怎么搭配中式婚服，去门店时不再手足无措，试戴也快了很多。</p>
+            <div class="meta">—— 影像观众 · 成都</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>“开店前反复看过”</h3>
+            <p>门店体验系列被区域同事当作培训材料使用，顾问讲解的节奏和耐心，比读手册更容易学会。</p>
+            <div class="meta">—— 影像观众 · 深圳</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于周大福视频的常见问答</h2>
+        <p>汇总观众与门店同事最常提出的疑问，帮助你更快找到想看的内容。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>周大福视频可以在哪里观看？</summary>
+          <p>本页影像库即为统一入口，按婚嫁、工艺、门店、设计师四个主题分类。也可以使用页面顶部的搜索框直接输入片名关键词，系统会即时筛选出匹配的影像卡片。</p>
+        </details>
+        <details>
+          <summary>影像里的珠宝作品可以直接购买吗？</summary>
+          <p>影像用于呈现工艺与佩戴效果，具体款式与库存请以门店或官方渠道为准。部分影片会在卡片说明中标注系列名称，可作为到店咨询的参考。</p>
+        </details>
+        <details>
+          <summary>为什么工艺纪录的时长普遍更长？</summary>
+          <p>手工工序需要按照真实节奏呈现，任何加速都会削弱细节的可信度。因此工艺类影像通常保留完整操作过程，适合想深入了解制作方式的观众。</p>
+        </details>
+        <details>
+          <summary>如何提交自己的故事或影像建议？</summary>
+          <p>可以使用页面下方的影像订阅表单留下联系方式与简短想法，内容团队会按主题整理，并在确认后安排拍摄或回访。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅影像更新</h2>
+          <p>留下邮箱，第一时间收到新上线周大福视频的通知与背后的拍摄手记，每两周一封，可随时取消。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="输入你的邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <span class="form-msg" id="formMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>周大福视频</h3>
+        <p style="font-size:.88rem">周大福视频影像库，收录品牌短片、黄金婚嫁影像、珠宝工艺纪录与门店体验内容，持续更新中。</p>
+      </div>
+      <div>
+        <h3>影像栏目</h3>
+        <ul>
+          <li><a href="#videos">婚嫁影像</a></li>
+          <li><a href="#videos">工艺纪录</a></li>
+          <li><a href="#videos">门店体验</a></li>
+          <li><a href="#videos">设计师访谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#brand-film">品牌短片说明</a></li>
+          <li><a href="#craft">拍摄流程</a></li>
+          <li><a href="#join">影像订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与联系</h3>
+        <ul>
+          <li><a href="#join">提交影像建议</a></li>
+          <li><a href="#videos">搜索周大福视频</a></li>
+          <li><a href="#faq">影像使用咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 周大福视频影像库 · 内容持续更新</span>
+      <span>页面内容用于介绍周大福视频主题影像与观看方式</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primaryNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var empty = document.getElementById('emptyState');
+  var input = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var currentFilter = 'all';
+
+  function apply(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.innerText + ' ' + (card.dataset.keywords||'')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      apply();
+    });
+  });
+
+  qBtn.addEventListener('click', function(){
+    apply();
+    if(input.value.trim()){
+      toast('已按“' + input.value.trim() + '”筛选影像');
+    } else {
+      toast('请输入片名或主题关键词');
+    }
+  });
+  input.addEventListener('input', function(){
+    if(input.value.trim() === '') apply();
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); qBtn.click(); }
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      btn.textContent = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + n;
+      toast(liked ? '已为这支影像点赞' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入我的收藏' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('share')){
+      var title = btn.closest('.card').querySelector('h3').textContent;
+      var shareText = '推荐观看周大福视频《' + title + '》';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareText + ' ' + location.href).then(function(){
+          toast('分享链接已复制，快去告诉朋友吧');
+        }, function(){
+          toast('分享提示：' + shareText);
+        });
+      } else {
+        toast('分享提示：' + shareText);
+      }
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      msg.textContent = '请填写正确的邮箱地址，例如 name@example.com';
+      msg.style.color = '#FFD7D7';
+      return;
+    }
+    msg.textContent = '订阅成功，新影像上线时会通知你。';
+    msg.style.color = '#F6E2A8';
+    toast('订阅成功，欢迎关注周大福视频');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+    toast('已回到页面顶部');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"周大福视频",
+      "url":"https://example.com/zhou-dafu-video",
+      "inLanguage":"zh-CN",
+      "description":"周大福视频影像库，收录品牌短片、黄金婚嫁影像、珠宝工艺纪录与门店体验内容。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/zhou-dafu-video?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"周大福视频影像库",
+      "description":"专注珠宝与黄金工艺的品牌影像内容平台，输出品牌短片、工艺纪录与门店体验影像。",
+      "foundingDate":"2026-12-24"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"周大福视频可以在哪里观看？",
+          "acceptedAnswer":{"@type":"Answer","text":"本页影像库即为统一入口，按婚嫁、工艺、门店、设计师四个主题分类，并支持搜索框即时筛选。"}
+        },
+        {
+          "@type":"Question",
+          "name":"影像里的珠宝作品可以直接购买吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"影像用于呈现工艺与佩戴效果，具体款式与库存请以门店或官方渠道为准。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
